@@ -1,0 +1,16 @@
+[
+  {
+    "function": "mix_eight_args",
+    "registers": {
+      "rdi": "0xa",
+      "rsi": "0x14",
+      "rdx": "0x1e",
+      "rcx": "0x28",
+      "r8": "0x32",
+      "r9": "0x3c",
+      "rsp": "0x7fffffffe4a0",
+      "rbp": "0x7fffffffe4a0"
+    },
+    "return_rax": "0xcafebc8e"
+  }
+]
